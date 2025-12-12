@@ -1,0 +1,35 @@
+{
+  "name": "subtitle-translator",
+  "version": "1.0.0",
+  "description": "专业的网页版字幕翻译工具 - 支持多AI引擎智能翻译SRT字幕文件，提供双语输出和在线预览功能",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "start": "npm install && npm run dev",
+    "setup": "npm install",
+    "serve": "npm run dev"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.9.1",
+    "srt-parser-2": "^1.2.1",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.1",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.3",
+    "terser": "^5.44.0",
+    "vite": "^4.5.0"
+  }
+}

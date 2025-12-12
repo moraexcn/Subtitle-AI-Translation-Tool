@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules/
+Disallow: /src/components/
+Disallow: /src/*.jsx
+
+Sitemap: https://your-domain.com/sitemap.xml

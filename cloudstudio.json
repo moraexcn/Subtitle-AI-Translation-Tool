@@ -1,0 +1,64 @@
+{
+  "name": "subtitle-translator",
+  "version": "1.0.0",
+  "description": "专业的网页版字幕翻译工具 - 支持多AI引擎智能翻译SRT字幕文件，提供双语输出和在线预览功能",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "ports": [
+    {
+      "port": 3000,
+      "name": "前端开发服务器",
+      "description": "Vite开发服务器端口 - 字幕AI翻译工具"
+    }
+  ],
+  "env": [
+    {
+      "name": "NODE_ENV",
+      "value": "development",
+      "description": "运行环境"
+    },
+    {
+      "name": "VITE_APP_NAME",
+      "value": "字幕AI翻译工具",
+      "description": "应用名称"
+    },
+    {
+      "name": "VITE_APP_VERSION",
+      "value": "1.0.0",
+      "description": "应用版本"
+    }
+  ],
+  "tasks": {
+    "install": {
+      "name": "安装依赖",
+      "command": "npm install"
+    },
+    "build": {
+      "name": "构建生产版本",
+      "command": "npm run build"
+    },
+    "dev": {
+      "name": "启动开发服务器",
+      "command": "npm run dev"
+    },
+    "preview": {
+      "name": "预览生产构建",
+      "command": "npm run preview"
+    },
+    "lint": {
+      "name": "代码质量检查",
+      "command": "npm run lint"
+    }
+  },
+  "features": {
+    "aiTranslation": true,
+    "srtSupport": true,
+    "bilingualOutput": true,
+    "realTimePreview": true,
+    "multiEngineSupport": true
+  }
+}
